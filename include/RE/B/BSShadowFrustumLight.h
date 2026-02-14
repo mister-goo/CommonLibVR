@@ -15,8 +15,7 @@ namespace RE
 		// override (BSShadowLight)
 		bool AreFocusShadowsSupported() override;  // 04
 		bool GetIsFrustumLight() override;         // 05 GetIsFrustumLight
-		// TODO: Fix method signatures - these don't match base class in upstream
-		// void Accumulate(uint32_t& globalShadowLightCount, uint32_t shadowMaskChannel, NiPointer<NiAVObject> cullingScene) override;  // 09 Accumulate
+		void Accumulate(std::uint32_t& globalShadowLightCount, std::uint32_t shadowMaskChannel, NiAVObject *cullingScene) override;  // 09 Accumulate
 		void Render() override;  // 0A Render
 		// bool UpdateCamera(const NiCamera& frameCamera) override;  // 10 UpdateCamera
 
